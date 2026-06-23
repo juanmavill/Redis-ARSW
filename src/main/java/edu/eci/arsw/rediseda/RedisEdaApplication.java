@@ -40,7 +40,7 @@ public class RedisEdaApplication {
             @Value("${app.stream-key}") String streamKey,
             @Value("${app.audit-file}") String auditFile) {
         return args -> {
-            System.out.println("Mini aplicacion de demostracion de Redis");
+            System.out.println("Mini aplicacion: Redis Streams + eventos");
 
             prepararDemo(redis, streamKey, auditFile);
 
