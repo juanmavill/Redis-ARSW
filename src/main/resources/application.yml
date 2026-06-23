@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: redis-eda
+  main:
+    banner-mode: off
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+app:
+  stream-key: banco.transferencias
+  audit-file: data/auditoria.txt
+
+logging:
+  level:
+    root: warn
